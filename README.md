@@ -26,23 +26,18 @@ La sincronizzazione è avviata dall’utente o secondo le impostazioni da lui sc
 
 Gli archivi cloud e i servizi citati trattano i dati secondo le proprie condizioni e informative. L’utente sceglie se collegarli e quali pratiche trasferire. Le copie remote restano sotto il controllo dell’utente e del fornitore di destinazione; eliminarle dal telefono non le elimina automaticamente dal cloud o dal NAS.
 
-## 3. Suggerimenti e richieste
+## 3. Suggerimenti, richieste e cancellazione
 
-Il modulo è facoltativo. Quando l’utente lo invia, l’app trasmette tramite HTTPS l’indirizzo email inserito, il testo del messaggio e la versione dell’app a un servizio Google Apps Script configurato dallo sviluppatore. Il servizio inoltra la segnalazione alla casella email di supporto. Il modulo non allega automaticamente foto, video, documenti o dati delle pratiche.
+Il modulo **Suggerimenti e richieste** è facoltativo. Quando l’utente lo invia, l’app trasmette tramite HTTPS l’indirizzo email inserito, il testo del messaggio e la versione dell’app a un servizio Google Apps Script configurato dallo sviluppatore. Il servizio inoltra la segnalazione alla casella email di supporto. Il modulo non allega automaticamente foto, video, documenti o dati delle pratiche.
 
-Email e messaggio vengono conservati nella casella di posta del destinatario secondo le normali regole di gestione della posta. Per chiederne la cancellazione, l’utente può contattare lo sviluppatore usando i recapiti di supporto indicati nella scheda Google Play. Si consiglia di non inserire nel messaggio dati personali o informazioni riservate non necessari.
+Email e messaggio vengono conservati nella casella di posta del destinatario secondo le normali regole del servizio email. Per chiedere la cancellazione di una segnalazione già inviata, l’utente può inviare un’altra segnalazione dal modulo indicando lo stesso indirizzo email e chiedendo esplicitamente la cancellazione del messaggio precedente, oppure usare il recapito di supporto indicato nella scheda Google Play. Lo sviluppatore rimuoverà il messaggio identificabile dalla casella di supporto; eventuali copie residue o backup gestiti dal provider email seguono le regole di conservazione di tale provider e non sono sotto il controllo dell’app.
+
+I file locali delle pratiche possono essere eliminati dall’utente tramite l’app o disinstallando l’app. Per eliminare copie già trasferite, l’utente deve intervenire direttamente nell’account Drive, Dropbox o nel NAS di destinazione: l’app e lo sviluppatore non possono rimuoverle da tali archivi per conto dell’utente. L’app non gestisce account personali Sopralluoghi né dati di pratica su server dello sviluppatore.
 
 ## 4. Sicurezza
 
 Le comunicazioni con Google Drive, Dropbox e il servizio del modulo di segnalazione usano connessioni HTTPS. Le credenziali del NAS e i token Dropbox conservati dall’app sono cifrati sul dispositivo con AES-GCM e una chiave custodita in Android Keystore. La cifratura del traffico SMB verso un NAS dipende invece dalle impostazioni del server e della rete scelta dall’utente. È consigliabile configurare il NAS per usare SMB cifrato e proteggere il dispositivo con un metodo di blocco.
 
-## 5. Conservazione, cancellazione e revoca
+## 5. Contatti
 
-- I file locali restano sul dispositivo finché l’utente non li elimina dall’app, usa la pulizia o disinstalla l’app.
-- Le copie trasferite a Drive, Dropbox o NAS devono essere eliminate dalla rispettiva destinazione se l’utente desidera rimuoverle anche lì.
-- L’utente può scollegare Drive o Dropbox dalle impostazioni dell’app e revocare l’autorizzazione dalle impostazioni di sicurezza del relativo account.
-- L’utente può chiedere la cancellazione di una segnalazione scrivendo ai recapiti di supporto presenti nella scheda Google Play.
-
-## 6. Contatti
-
-Per domande su questa informativa o richieste relative ai dati inviati tramite il modulo, contattare lo sviluppatore usando l’indirizzo di supporto indicato nella scheda dell’app su Google Play.
+Per domande su questa informativa, richieste di cancellazione delle segnalazioni o altre richieste relative ai dati, usare il modulo Suggerimenti e richieste oppure l’indirizzo di supporto indicato nella scheda dell’app su Google Play.
