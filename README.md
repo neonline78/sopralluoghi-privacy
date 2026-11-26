@@ -1,48 +1,48 @@
-# Informativa sulla Privacy - Applicazione "Sopralluoghi"
+# Informativa sulla Privacy – Sopralluoghi Peritali
 
-*Ultimo aggiornamento: Novembre 2026*
+*Ultimo aggiornamento: 26 novembre 2026*
 
-L'applicazione **Sopralluoghi** è progettata per gestire i dati dei sopralluoghi sul dispositivo e trasferirli alle destinazioni scelte dall'utente. La presente informativa descrive i dati trattati e le relative modalità di gestione.
+Sopralluoghi Peritali consente di creare e gestire pratiche di sopralluogo, acquisire contenuti multimediali e trasferire i file alle destinazioni selezionate dall’utente. Questa informativa descrive quali dati vengono trattati, per quali finalità e come gestirli.
 
----
+## 1. Dati e funzioni del dispositivo
 
-### 1. Tipologia di dati trattati e finalità
+- **Posizione precisa e approssimativa:** le coordinate vengono usate per geolocalizzare il sopralluogo, ricavarne l’indirizzo, applicare il sigillo peritale e verificare la distanza quando si importano foto o video dal rullino. Alcuni dati di luogo possono comparire nei file o nei PDF del sopralluogo.
+- **Foto, video e relativi metadati:** vengono acquisiti con la fotocamera o importati su scelta dell’utente. L’app può applicare il sigillo alle immagini importate e creare miniature o fotogrammi per il PDF, se configurato.
+- **Audio e dettatura:** il microfono è usato per registrare video e note vocali. La dettatura può coinvolgere il servizio di riconoscimento vocale configurato sul dispositivo, secondo le impostazioni e le condizioni del relativo fornitore.
+- **Documenti:** lo scanner consente di acquisire documenti cartacei da allegare alla pratica.
+- **Dati e file della pratica:** comprendono informazioni inserite dall’utente, note, documenti, foto, video, audio e PDF. Sono conservati nella cartella privata dell’app sul dispositivo fino a quando l’utente li elimina, usa le funzioni di pulizia o disinstalla l’app.
 
-L'applicazione richiede l'accesso ad alcune funzioni hardware e risorse del dispositivo esclusivamente per scopi operativi e tecnici legati allo svolgimento dei sopralluoghi:
+L’app non richiede la creazione di un account Sopralluoghi e non usa i contenuti delle pratiche per pubblicità o profilazione.
 
-* **Fotocamera (`CAMERA`):** Utilizzata unicamente per scattare fotografie, registrare video dello stato dei luoghi e scansionare documenti/verbali cartacei tramite le librerie Google ML Kit Document Scanner.
-* **Microfono (`RECORD_AUDIO`):** Utilizzato per la registrazione dell'audio nei video acquisiti e per la dettatura vocale degli appunti peritali.
-* **Geolocalizzazione (`ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`):** Utilizzata per rilevare le coordinate geografiche al momento dell'inizio del rilievo, ricavare l'indirizzo civico tramite geocodifica inversa per nominare la cartella del sopralluogo e apporre il timbro/sigillo sulle immagini e sul brogliaccio riepilogativo.
-* **Memoria e File Locali:** L'applicazione archivia i file generati all'interno della cartella privata dell'app nel dispositivo (`getExternalFilesDir`).
+## 2. Trasferimento e servizi di terze parti
 
----
+La sincronizzazione è avviata dall’utente o secondo le impostazioni da lui scelte. I file vengono trasferiti alla destinazione configurata:
 
-### 2. Archiviazione, Trasferimento e Condivisione dei Dati
+- **Google Drive:** l’app usa l’accesso limitato ai file creati o gestiti dall’app (drive.file) nell’account Google collegato. Non accede agli altri file del Drive.
+- **Dropbox:** se selezionato, l’app autorizza l’accesso alla cartella dell’app Dropbox e trasferisce i file scelti dall’utente. L’autorizzazione è limitata alle funzioni necessarie per caricare contenuti e leggere i metadati.
+- **NAS tramite SMB:** se configurato, i file vengono inviati direttamente al server indicato dall’utente, sulla rete raggiungibile dal dispositivo. L’app non gestisce il NAS. La cifratura del trasferimento dipende dal protocollo e dalle impostazioni del NAS; l’app non garantisce che ogni configurazione SMB cifri il traffico.
+- **Google Play Billing:** Google gestisce gli acquisti e gli abbonamenti. L’app non riceve né conserva i dati della carta di pagamento.
+- **Servizi Google e Android:** la geocodifica, la scansione documenti e il riconoscimento vocale possono coinvolgere i servizi configurati sul dispositivo o forniti da Google, secondo le relative condizioni.
 
-I dati sono conservati sul dispositivo o inviati alle destinazioni e ai servizi che l’utente sceglie di utilizzare:
+Gli archivi cloud e i servizi citati trattano i dati secondo le proprie condizioni e informative. L’utente sceglie se collegarli e quali pratiche trasferire. Le copie remote restano sotto il controllo dell’utente e del fornitore di destinazione; eliminarle dal telefono non le elimina automaticamente dal cloud o dal NAS.
 
-* **Nessun server proprietario:** Gli sviluppatori dell'applicazione non dispongono di server centralizzati, database remoti o sistemi di telemetria proprietari in grado di raccogliere, archiviare o visualizzare i dati degli utenti.
-* **Google Drive:** Se l'utente collega il proprio account, l'app usa l'autorizzazione `drive.file` per creare e gestire i file e le cartelle dell'app. I file dei sopralluoghi scelti per la sincronizzazione vengono trasferiti all'account Drive collegato. L'app non accede agli altri file del Drive.
-* **NAS Locale (Protocollo SMB):** Se l'utente configura un NAS, l'app trasferisce i file direttamente al server indicato tramite SMB. Nome utente e password NAS sono cifrati sul dispositivo con AES-GCM usando una chiave custodita in Android Keystore; i dati cifrati sono esclusi dai backup. Le credenziali vengono inviate al NAS configurato per autenticare il collegamento e non a server gestiti dallo sviluppatore.
-* **Servizi Google:** Il collegamento Drive, Google Play Billing, lo scanner documenti e le funzioni Android/Google di riconoscimento vocale o geocodifica possono coinvolgere i relativi servizi Google secondo le impostazioni del dispositivo e dell'account. L'app non gestisce server proprietari né usa i dati per pubblicità o profilazione.
+## 3. Suggerimenti e richieste
 
----
+Il modulo è facoltativo. Quando l’utente lo invia, l’app trasmette tramite HTTPS l’indirizzo email inserito, il testo del messaggio e la versione dell’app a un servizio Google Apps Script configurato dallo sviluppatore. Il servizio inoltra la segnalazione alla casella email di supporto. Il modulo non allega automaticamente foto, video, documenti o dati delle pratiche.
 
-### 3. Acquisti in-app e Abbonamenti
+Email e messaggio vengono conservati nella casella di posta del destinatario secondo le normali regole di gestione della posta. Per chiederne la cancellazione, l’utente può contattare lo sviluppatore usando i recapiti di supporto indicati nella scheda Google Play. Si consiglia di non inserire nel messaggio dati personali o informazioni riservate non necessari.
 
-Le transazioni economiche relative all'acquisto della licenza o alla sottoscrizione dell'abbonamento sono gestite interamente da **Google Play Billing** (Google LLC). L'applicazione non acquisisce né conserva i dati di pagamento o le carte di credito dell'utente, che rimangono protetti dai sistemi di sicurezza di Google.
+## 4. Sicurezza
 
----
+Le comunicazioni con Google Drive, Dropbox e il servizio del modulo di segnalazione usano connessioni HTTPS. Le credenziali del NAS e i token Dropbox conservati dall’app sono cifrati sul dispositivo con AES-GCM e una chiave custodita in Android Keystore. La cifratura del traffico SMB verso un NAS dipende invece dalle impostazioni del server e della rete scelta dall’utente. È consigliabile configurare il NAS per usare SMB cifrato e proteggere il dispositivo con un metodo di blocco.
 
-### 4. Diritti dell'utente e Cancellazione dei Dati
+## 5. Conservazione, cancellazione e revoca
 
-Tutti i contenuti multimediali, appunti e documenti generati risiedono sotto il controllo diretto dell'utente:
-* I file conservati sul dispositivo restano fino a quando l'utente li elimina dall'app, usa la funzione di pulizia o disinstalla l'app. La disinstallazione rimuove i dati locali dell'app.
-* Le copie già trasferite su Google Drive o sul NAS restano nella destinazione finché l'utente non le elimina da lì; l'eliminazione della copia locale non rimuove le copie remote.
-* Per revocare l'accesso dell'app a Google Drive, l'utente può disconnettere l'account dalle impostazioni dell'app o dalle impostazioni di sicurezza del proprio Account Google (sezione "App di terze parti con accesso all'account").
+- I file locali restano sul dispositivo finché l’utente non li elimina dall’app, usa la pulizia o disinstalla l’app.
+- Le copie trasferite a Drive, Dropbox o NAS devono essere eliminate dalla rispettiva destinazione se l’utente desidera rimuoverle anche lì.
+- L’utente può scollegare Drive o Dropbox dalle impostazioni dell’app e revocare l’autorizzazione dalle impostazioni di sicurezza del relativo account.
+- L’utente può chiedere la cancellazione di una segnalazione scrivendo ai recapiti di supporto presenti nella scheda Google Play.
 
----
+## 6. Contatti
 
-### 5. Contatti
-
-Per qualsiasi chiarimento o richiesta riguardante la presente Informativa sulla Privacy, è possibile contattare lo sviluppatore all'indirizzo email di supporto indicato sulla scheda del Google Play Store.
+Per domande su questa informativa o richieste relative ai dati inviati tramite il modulo, contattare lo sviluppatore usando l’indirizzo di supporto indicato nella scheda dell’app su Google Play.
