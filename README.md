@@ -1,8 +1,8 @@
 # Informativa sulla Privacy – Sopralluoghi Peritali
 
-*Ultimo aggiornamento: 26 novembre 2026*
+*Ultimo aggiornamento: 29 dicembre 2026*
 
-Sopralluoghi Peritali consente di creare e gestire pratiche di sopralluogo, acquisire contenuti multimediali e trasferire i file alle destinazioni selezionate dall’utente. Questa informativa descrive quali dati vengono trattati, per quali finalità e come gestirli.
+Sopralluoghi Peritali consente di creare e gestire pratiche di sopralluogo, acquisire contenuti multimediali e trasferire i file alle destinazioni selezionate dall’utente. Questa informativa descrive quali dati vengono trattati, per quali finalità e come gestirli. Dalla versione 2.2.7 l’app è gratuita e le funzionalità sono accessibili senza licenza.
 
 ## 1. Dati e funzioni del dispositivo
 
@@ -21,7 +21,6 @@ La sincronizzazione è avviata dall’utente o secondo le impostazioni da lui sc
 - **Google Drive:** l’app usa l’accesso limitato ai file creati o gestiti dall’app (drive.file) nell’account Google collegato. Non accede agli altri file del Drive.
 - **Dropbox:** se selezionato, l’app autorizza l’accesso alla cartella dell’app Dropbox e trasferisce i file scelti dall’utente. L’autorizzazione è limitata alle funzioni necessarie per caricare contenuti e leggere i metadati.
 - **NAS tramite SMB:** se configurato, i file vengono inviati direttamente al server indicato dall’utente, sulla rete raggiungibile dal dispositivo. L’app non gestisce il NAS. La cifratura del trasferimento dipende dal protocollo e dalle impostazioni del NAS; l’app non garantisce che ogni configurazione SMB cifri il traffico.
-- **Google Play Billing:** Google gestisce gli acquisti e gli abbonamenti. L’app non riceve né conserva i dati della carta di pagamento.
 - **Servizi Google e Android:** la geocodifica, la scansione documenti e il riconoscimento vocale possono coinvolgere i servizi configurati sul dispositivo o forniti da Google, secondo le relative condizioni.
 
 Gli archivi cloud e i servizi citati trattano i dati secondo le proprie condizioni e informative. L’utente sceglie se collegarli e quali pratiche trasferire. Le copie remote restano sotto il controllo dell’utente e del fornitore di destinazione; eliminarle dal telefono non le elimina automaticamente dal cloud o dal NAS.
